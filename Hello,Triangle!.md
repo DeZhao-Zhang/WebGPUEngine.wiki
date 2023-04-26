@@ -6,6 +6,10 @@
 ![image](https://user-images.githubusercontent.com/21255807/234472580-295ef05a-e1ef-4e35-b2a3-e10aa36a0bf3.png)
 - 填写信息(请求协议、域名、端口号)
 ![image](https://user-images.githubusercontent.com/21255807/234473067-aa68689a-0b1b-4f9c-992f-ac03784a298e.png)
+- 在页面中添加token
+```
+<meta http-equiv="origin-trial" content="token">
+```
 
 
 
