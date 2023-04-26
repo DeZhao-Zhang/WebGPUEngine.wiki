@@ -1,4 +1,7 @@
-本教程中，我们使用WebGPU实现自己的第一个demo，绘制一个三角形。
+本教程中，我们使用WebGPU实现自己的第一个demo，绘制一个三角形，效果如下。
+
+![image](https://user-images.githubusercontent.com/21255807/234480542-cda8f297-c25d-4c54-b4d1-40f957c9e7e6.png)
+
 
 # 你的第一个三角形
 - WebGPU 初始化
@@ -186,6 +189,15 @@ device.queue.submit([commandEncoder.finish()]);
 </head>
 <body>
 <canvas id="canvas-container"></canvas>
+<style>
+    html, body, #canvas-container {
+        margin: 0;
+        padding: 0;
+        width: 100%;
+        height: 100%;
+    }
+
+</style>
 <script>
     async function main(){
 
@@ -253,9 +265,9 @@ device.queue.submit([commandEncoder.finish()]);
 
     function getVertexData(device){
         const vertices = new Float32Array([
-            -1.0, -1.0, 0, 1, 1, 0, 0, 1, // Bottom left, red
-            -0.0, 1.0, 0, 1, 0, 1, 0, 1, // Top, green
-            1.0, -1.0, 0, 1, 0, 0, 1, 1, // Bottom right, blue
+            -0.5, -0.5, 0, 1, 1, 0, 0, 1, // Bottom left, red
+            -0.0, 0.5, 0, 1, 0, 1, 0, 1, // Top, green
+            0.5, -0.5, 0, 1, 0, 0, 1, 1, // Bottom right, blue
         ]);
 
         const vertexBuffer = device.createBuffer({
@@ -376,7 +388,7 @@ device.queue.submit([commandEncoder.finish()]);
 
         requestAnimationFrame(render);
     }
-    
+
 </script>
 </body>
 </html>
@@ -394,5 +406,6 @@ device.queue.submit([commandEncoder.finish()]);
 ```
 
 # 参考资料
+[Hello,Triangle](https://github.com/DeZhao-Zhang/WebGPUEngine/wiki/Hello%2CTriangle%21)
 [drawing-a-webgpu-triangle](https://carmencincotti.com/2022-04-18/drawing-a-webgpu-triangle/)
-
+[Lesson1 三角和方块的故事](https://github.com/hjlld/LearningWebGPU/blob/wgsl/Lesson1_Triangle_and_square/Tutorial/Lesson1_Triangle_and_square.md)
