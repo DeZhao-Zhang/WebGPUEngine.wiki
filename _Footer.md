@@ -1,3 +1,5 @@
 - [学习资料](https://github.com/DeZhao-Zhang/WebGPUEngine/wiki/%E5%AD%A6%E4%B9%A0%E8%B5%84%E6%96%99)
+- WebGPU 从入门到放弃系列
+- - [WebGPU 从入门到放弃 01（你的第一个三角形）](https://github.com/DeZhao-Zhang/WebGPUEngine/wiki/WebGPU-%E4%BB%8E%E5%85%A5%E9%97%A8%E5%88%B0%E6%94%BE%E5%BC%83-01%EF%BC%88%E4%BD%A0%E7%9A%84%E7%AC%AC%E4%B8%80%E4%B8%AA%E4%B8%89%E8%A7%92%E5%BD%A2%EF%BC%89)
 - 光线追踪系列
 - - [光线追踪 1（基本概念&Whitted Style Ray Tracing）](https://github.com/DeZhao-Zhang/WebGPUEngine/wiki/%E5%85%89%E7%BA%BF%E8%BF%BD%E8%B8%AA-1%EF%BC%88%E5%9F%BA%E6%9C%AC%E6%A6%82%E5%BF%B5&Whitted-Style-Ray-Tracing%EF%BC%89)
