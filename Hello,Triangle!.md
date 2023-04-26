@@ -393,5 +393,6 @@ device.queue.submit([commandEncoder.finish()]);
 <meta http-equiv="origin-trial" content="token">
 ```
 
-
+# 参考资料
+[drawing-a-webgpu-triangle](https://carmencincotti.com/2022-04-18/drawing-a-webgpu-triangle/)
 
