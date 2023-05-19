@@ -6,3 +6,4 @@
 - WebGL基础系列
 - - [Cube Map 系列之：手把手教你 实现 立方体贴图](https://github.com/DeZhao-Zhang/WebGPUEngine/wiki/Cube-Map-%E7%B3%BB%E5%88%97%E4%B9%8B%EF%BC%9A%E6%89%8B%E6%8A%8A%E6%89%8B%E6%95%99%E4%BD%A0-%E4%BD%BF%E7%94%A8-%E7%AB%8B%E6%96%B9%E4%BD%93%E8%B4%B4%E5%9B%BE)
 - - [Cube Map 系列之：手把手教你 实现 环境光贴图](https://github.com/DeZhao-Zhang/WebGPUEngine/wiki/Cube-Map-%E7%B3%BB%E5%88%97%E4%B9%8B%EF%BC%9A%E6%89%8B%E6%8A%8A%E6%89%8B%E6%95%99%E4%BD%A0-%E5%AE%9E%E7%8E%B0-%E7%8E%AF%E5%A2%83%E5%85%89%E8%B4%B4%E5%9B%BE)
+- - [Cube Map 系列之：手把手教你 实现天空盒（Sky Box）](https://github.com/DeZhao-Zhang/WebGPUEngine/wiki/Cube-Map-%E7%B3%BB%E5%88%97%E4%B9%8B%EF%BC%9A%E6%89%8B%E6%8A%8A%E6%89%8B%E6%95%99%E4%BD%A0-%E5%AE%9E%E7%8E%B0%E5%A4%A9%E7%A9%BA%E7%9B%92%EF%BC%88Sky-Box%EF%BC%89)
