@@ -1,6 +1,8 @@
 
 # 什么是天空盒
-![在这里插入图片描述](https://img-blog.csdnimg.cn/20d1847aeb294d008376ad33d12d5fcf.gif)
+![CPT2305191454-300x183](https://github.com/DeZhao-Zhang/WebGPUEngine/assets/21255807/7cc01f79-f48a-4b7b-b569-c7dfbd4a1a61)
+
+
 - An skybox is a box with textures on it to look like the sky in all directions or rather to look like what is very far away including the horizon.
 - 天空盒是一个使用纹理贴图构建的盒子，人在其中朝任何一个方向看去，其纹理彷佛天空一样包裹着视野。
 
@@ -20,7 +22,7 @@
 # 开始制作天空盒
 ## 效果图
 
-![在这里插入图片描述](https://img-blog.csdnimg.cn/08b45d57887f4c7aa66a21a379c22646.gif)
+![CPT2305191455-300x186](https://github.com/DeZhao-Zhang/WebGPUEngine/assets/21255807/73109706-cb1f-417e-bf84-b90d22d8ce56)
 
 ## 开肝
 
@@ -493,8 +495,7 @@ gl.drawArrays(gl.TRIANGLES, 0, 6 * 6);
 - 下面我们按照之前的操作，重新添加Cube对象，并进行环境光贴图
 
 ## 效果图
-![在这里插入图片描述](https://img-blog.csdnimg.cn/e77cc705a4a842f1bff4151ba5edd78c.gif)
-
+![CPT2305191454-300x183](https://github.com/DeZhao-Zhang/WebGPUEngine/assets/21255807/7cc01f79-f48a-4b7b-b569-c7dfbd4a1a61)
 ## 完整代码
 ```
 <!DOCTYPE html>
